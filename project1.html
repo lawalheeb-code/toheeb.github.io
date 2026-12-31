@@ -3,109 +3,96 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Olist E-Commerce Sales & Customer Analysis | Toheeb</title>
+<title>E-Commerce Customer Behaviour & Conversion Analysis | Toheeb</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
-.case-section{padding:78px 8%}.case-section.dark{background:#0d1117}.case-wrap{max-width:1100px;margin:auto}.case-intro{max-width:850px;margin-bottom:38px}.case-intro p,.case-card p{color:#a7adb8;line-height:1.8}.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.case-card{background:#111820;border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:22px}.case-card h3{font-size:17px;margin:0 0 10px}.case-card p{font-size:14px}.metric{font-size:25px;font-weight:800;color:#fff;margin:8px 0}.case-table-wrap{overflow-x:auto;border:1px solid rgba(255,255,255,.1);border-radius:12px}.case-table{width:100%;border-collapse:collapse;min-width:600px}.case-table th,.case-table td{text-align:left;padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.08);font-size:14px}.case-table th{color:#fff;background:#111820}.case-table td{color:#b8c0cb}.case-table tr:last-child td{border:0}.case-note{color:#8f98a6;font-size:13px;line-height:1.7;margin-top:14px}.case-code{overflow-x:auto;background:#090d12;border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:16px;color:#dce6f2;font:12px/1.7 ui-monospace,Consolas,monospace;white-space:pre}.case-label{color:#7b83ff;font-size:12px;font-weight:800;letter-spacing:1.2px}.case-section h2{margin:10px 0 14px}.case-findings{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.case-dashboard{margin:20px 0 30px;border:1px solid rgba(255,255,255,.1);border-radius:14px;overflow:hidden;background:#111820}.case-dashboard img{width:100%;display:block}.case-cta{padding:60px 8%;text-align:center}.case-cta p{color:#a7adb8;line-height:1.8;max-width:760px;margin:15px auto}.case-tag{display:inline-block;padding:6px 9px;margin:4px;border-radius:6px;background:rgba(91,97,255,.1);border:1px solid rgba(91,97,255,.2);font-size:12px;color:#c5caff}
-@media(max-width:850px){.case-grid{grid-template-columns:repeat(2,1fr)}.case-findings{grid-template-columns:1fr}}@media(max-width:600px){.case-section{padding:58px 5%}.case-grid{grid-template-columns:1fr}.case-card{padding:19px}}
+:root{--p1-bg:#0d1117;--p1-card:#111820;--p1-line:rgba(255,255,255,.1);--p1-muted:#a7adb8;--p1-accent:#7b83ff;--p1-green:#4ade80}
+.p1-page{background:#090d12;color:#f4f6fa;font-family:Inter,Arial,sans-serif}.p1-page *{box-sizing:border-box}.p1-page header{position:relative;z-index:2}.p1-page .p1-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 8%;background:#090d12;border-bottom:1px solid rgba(255,255,255,.07)}.p1-page .logo{font-weight:800;letter-spacing:2px;color:#fff}.p1-page .nav-links{display:flex;flex-wrap:wrap;gap:22px}.p1-page .nav-links a{color:#c6ccd5;text-decoration:none;font-size:13px}.p1-page .nav-links a:hover{color:#fff}
+.p1-hero{padding:86px 8% 76px;background:linear-gradient(135deg,#111827,#0d1117 62%,#14152a);border-bottom:1px solid var(--p1-line)}.p1-wrap{width:min(1120px,100%);margin:0 auto}.p1-eyebrow,.p1-label{color:var(--p1-accent);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.p1-hero h1{max-width:880px;font-size:clamp(34px,5vw,56px);line-height:1.1;letter-spacing:-1.6px;margin:15px 0}.p1-hero p.p1-summary{max-width:820px;color:#b6bfcc;font-size:16px;line-height:1.85;margin:0}.p1-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.p1-tags span{padding:7px 11px;border:1px solid rgba(123,131,255,.25);background:rgba(123,131,255,.1);border-radius:7px;color:#d9dcff;font-size:12px}
+.p1-section{padding:72px 8%;background:#090d12}.p1-section.dark{background:var(--p1-bg)}.p1-heading{max-width:850px;margin-bottom:30px}.p1-heading h2{font-size:clamp(25px,3vw,34px);letter-spacing:-.6px;margin:10px 0 12px}.p1-heading p:last-child{color:var(--p1-muted);font-size:15px;line-height:1.85}.p1-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.p1-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.p1-card{height:100%;background:var(--p1-card);border:1px solid var(--p1-line);border-radius:14px;padding:22px}.p1-card h3{font-size:17px;margin:4px 0 10px}.p1-card p{color:#aeb7c4;font-size:14px;line-height:1.75;margin:0}.p1-value{font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.8px;margin:9px 0;color:#fff}.p1-small{font-size:12px!important;color:#8994a3!important;margin-top:10px!important}.p1-table-wrap{overflow-x:auto;border:1px solid var(--p1-line);border-radius:12px}.p1-table{width:100%;min-width:700px;border-collapse:collapse}.p1-table th,.p1-table td{text-align:left;vertical-align:top;padding:13px 15px;border-bottom:1px solid rgba(255,255,255,.08);font-size:13px;line-height:1.6}.p1-table th{background:#151c26;color:#fff;font-weight:700}.p1-table td{color:#b7c0cc}.p1-table tr:last-child td{border-bottom:0}.p1-note{max-width:1120px;color:#8e9aaa;font-size:12px;line-height:1.7;margin:14px auto 0}.p1-code{overflow-x:auto;white-space:pre;background:#080b10;border:1px solid rgba(255,255,255,.1);border-radius:9px;padding:14px;color:#dce6f2;font:12px/1.7 Consolas,monospace;margin:12px 0}.p1-image{overflow:hidden;border:1px solid var(--p1-line);border-radius:14px;background:#111820;margin:18px 0 28px}.p1-image img{width:100%;height:auto;display:block}.p1-image figcaption{padding:12px 15px;color:#9da8b6;font-size:12px;line-height:1.6}.p1-dashboard-grid{display:grid;grid-template-columns:1fr;gap:20px}.p1-cta{text-align:center;padding:70px 8%;background:#101722}.p1-cta p{max-width:780px;margin:13px auto;color:#aeb7c4;line-height:1.8}.p1-back{display:inline-block;margin-top:14px;padding:12px 19px;border:1px solid rgba(123,131,255,.35);border-radius:8px;color:#fff;text-decoration:none;font-size:13px}.p1-back:hover{background:rgba(123,131,255,.12)}
+@media(max-width:850px){.p1-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.p1-page .p1-nav{padding:18px 5%}.p1-hero,.p1-section{padding-left:5%;padding-right:5%}}
+@media(max-width:600px){.p1-page .p1-nav{align-items:flex-start;flex-direction:column}.p1-page .nav-links{gap:13px}.p1-hero{padding-top:60px}.p1-section{padding-top:55px;padding-bottom:55px}.p1-grid,.p1-grid.two{grid-template-columns:1fr}.p1-card{padding:19px}}
 </style>
 </head>
-<body>
-<header><nav><div class="logo">TOHEEB</div><div class="nav-links"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></div></nav></header>
+<body class="p1-page">
+<header><nav class="p1-nav"><div class="logo">TOHEEB</div><div class="nav-links"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></div></nav></header>
 <main>
-<section class="project-hero">
-<p>POWER BI PROJECT · OLIST BRAZILIAN E-COMMERCE</p>
-<h1>E-Commerce Sales, Product Performance & Customer Experience Analysis</h1>
-<p>An end-to-end analysis of Olist marketplace data, examining revenue, product categories, order activity, repeat purchasing and customer reviews to identify commercial and customer-experience priorities.</p>
-</section>
+<section class="p1-hero"><div class="p1-wrap"><p class="p1-eyebrow">POWER BI PROJECT · E-COMMERCE ANALYTICS</p><h1>E-Commerce Customer Behaviour, Conversion & Sales Analysis</h1><p class="p1-summary">An end-to-end analysis of customer interactions, sessions, purchases, products and reviews. The report explores how users engage with the catalogue, how sessions convert into purchases, which products and categories generate sales, and how customers rate their experience.</p><div class="p1-tags"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Data Modeling</span><span>Customer Analytics</span></div></div></section>
 
-<section class="case-section dark"><div class="case-wrap case-intro">
-<p class="case-label">PROJECT OVERVIEW</p><h2>Turning marketplace data into business decisions</h2>
-<p>The analysis brings together Olist's order, order-item, payment, product, customer, seller, geolocation and review records. I assessed the source data, prepared the analytical model, developed Power BI report pages and investigated sales concentration, customer purchasing patterns and review performance. The focus was to distinguish product revenue from payment value, identify category-level differences and translate the evidence into practical actions.</p>
-</div><div class="case-wrap case-grid">
-<div class="case-card"><div class="case-label">PRODUCT ITEM REVENUE</div><div class="metric">R$13.59M</div><p>Sum of item prices, excluding freight.</p></div>
-<div class="case-card"><div class="case-label">ORDERS</div><div class="metric">99,441</div><p>Distinct order records in the orders table.</p></div>
-<div class="case-card"><div class="case-label">CUSTOMER IDENTITIES</div><div class="metric">96,096</div><p>Distinct customer_unique_id values.</p></div>
+<section class="p1-section dark"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">PROJECT OVERVIEW</p><h2>Connecting engagement to commercial outcomes</h2><p>The six source tables provide complementary views of customer activity. I used the interaction and session records to understand engagement and conversion, connected purchase records to products to assess revenue and product performance, and used review data to examine customer feedback. The Power BI report is organized into Product Performance & Sales, Customer Behaviour & Conversion, and Customer Reviews & Rating.</p></div><div class="p1-grid"><article class="p1-card"><p class="p1-label">INTERACTIONS</p><div class="p1-value">100,000</div><p>Recorded interaction events across the analysis period.</p></article><article class="p1-card"><p class="p1-label">SESSION CONVERSION</p><div class="p1-value">7.46%</div><p>1,440 converted sessions out of 19,315 sessions.</p></article><article class="p1-card"><p class="p1-label">PURCHASE VALUE</p><div class="p1-value">129,510.85</div><p>Sum of purchase total_amount across 1,737 purchase-line records.</p><p class="p1-small">The supplied files do not specify a currency label, so no currency symbol is added.</p></article></div></div></section>
+
+<section class="p1-section"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">DATASET PROFILE</p><h2>Six source tables, six analytical roles</h2><p>Row counts below are raw CSV records before report filters. Each table has a different grain; purchase rows are not the same thing as distinct orders.</p></div><div class="p1-table-wrap"><table class="p1-table"><thead><tr><th>Source table</th><th>Rows</th><th>Table grain and purpose</th><th>Key fields used</th></tr></thead><tbody>
+<tr><td>interactions</td><td>100,000</td><td>One recorded interaction event per interaction_id.</td><td>interaction_id, user_id, product_id, session_id, interaction_type, timestamp, dwell_time_ms</td></tr>
+<tr><td>products</td><td>1,000</td><td>One catalogue record per product.</td><td>product_id, product_name, category, subcategory, brand, price, rating_avg, review_count, stock_quantity, date_added</td></tr>
+<tr><td>purchases</td><td>1,737</td><td>One purchase-line record per purchase_id. order_id repeats when an order contains multiple items.</td><td>purchase_id, order_id, user_id, product_id, session_id, interaction_id, quantity, unit_price, total_amount, order_date</td></tr>
+<tr><td>reviews</td><td>1,253</td><td>One review record per review_id.</td><td>review_id, user_id, product_id, purchase_id, rating, title, review_text, review_date</td></tr>
+<tr><td>sessions</td><td>19,315</td><td>One browsing session per session_id, including its conversion flag and device.</td><td>session_id, user_id, start_time, device_type, referrer_source, is_converted</td></tr>
+<tr><td>users</td><td>10,000</td><td>One profile record per user_id.</td><td>user_id, age, gender, country, city, signup_date, income_level, preferred_category, loyalty_tier</td></tr>
+</tbody></table></div><p class="p1-note">The PBIX also contains a derived <strong>Calender</strong> table for time-based analysis. It is a model table, not an additional CSV in the supplied archive.</p>
+<div class="p1-grid two" style="margin-top:22px"><article class="p1-card"><h3>Core activity period</h3><div class="p1-value">Jan 2023 – May 2026</div><p>Interactions and sessions run from 4 January 2023 to 31 May 2026. Purchase dates run from 15 January 2023 to 31 May 2026.</p></article><article class="p1-card"><h3>Review-date coverage</h3><div class="p1-value">Jan 2022 – Jun 2026</div><p>Review dates range from 13 January 2022 to 20 June 2026. Forty-three review records predate the start of the core interaction and purchase period and should be checked before time-based comparisons.</p></article></div>
 </div></section>
 
-<section class="case-section"><div class="case-wrap case-intro"><p class="case-label">DATASET PROFILE</p><h2>Source tables and coverage</h2><p>The supplied source archive contains eight CSV tables. Counts are raw source row counts before report-level filtering. Order purchase dates span 4 September 2016 to 17 October 2018.</p></div>
-<div class="case-wrap case-table-wrap"><table class="case-table"><thead><tr><th>Source table</th><th>Rows</th><th>Analytical role</th></tr></thead><tbody>
-<tr><td>olist_customers_dataset</td><td>99,441</td><td>Customer records and customer identity mapping</td></tr>
-<tr><td>olist_geolocation_dataset</td><td>1,000,163</td><td>Postal-code geolocation attributes</td></tr>
-<tr><td>olist_order_items_dataset</td><td>112,650</td><td>Products, sellers, item prices and freight by order item</td></tr>
-<tr><td>olist_order_payments_dataset</td><td>103,886</td><td>Payment type, installments and payment value</td></tr>
-<tr><td>olist_order_reviews_dataset</td><td>99,224</td><td>Review scores and optional written feedback</td></tr>
-<tr><td>olist_orders_dataset</td><td>99,441</td><td>Order status and purchase/delivery timestamps</td></tr>
-<tr><td>olist_products_dataset</td><td>32,951</td><td>Product categories and physical/product attributes</td></tr>
-<tr><td>olist_sellers_dataset</td><td>3,095</td><td>Seller identity and location</td></tr>
-</tbody></table></div>
-<p class="case-note case-wrap">The PBIX report has three pages: Sales and Revenue Analysis, Product and Category Performance, and Customer and Review Analysis. The supplied ZIP does not include a separate English product-category translation CSV, so category labels retain their source-language names.</p></section>
+<section class="p1-section dark"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">DATA QUALITY REVIEW</p><h2>What I checked and how the issues should be handled</h2><p>I checked row duplication, key uniqueness, missing values and links between the six source tables. The checks show that missing values should be interpreted in context rather than replaced automatically.</p></div><div class="p1-grid two">
+<article class="p1-card"><h3>Purchase table grain</h3><p>All 1,737 purchase_id values are unique, but there are only 1,440 distinct order_id values. The 297 repeated order_id occurrences reflect multiple purchase lines within an order. Count distinct order_id for order KPIs; do not count purchase rows as orders.</p></article>
+<article class="p1-card"><h3>Review records without a purchase link</h3><p>200 of 1,253 review rows have a blank purchase_id. All non-blank purchase_id values matched the purchases table. Retain these reviews for product and user-level feedback analysis, but do not treat them as purchase-linked observations.</p></article>
+<article class="p1-card"><h3>Products with no rating</h3><p>548 products have a blank rating_avg and review_count of zero. The stored product review_count matches the review rows for all products. For the 452 products with reviews, rating_avg matches the review-record mean rounded to one decimal place. A missing rating therefore represents a product with no reviews, not a zero-star score; leave it blank.</p></article>
+<article class="p1-card"><h3>Review dates outside the core period</h3><p>43 review rows are dated in 2022, earlier than the first interaction and purchase records in 2023. All 43 also have a blank purchase_id. Keep them identifiable and exclude or separately flag them when comparing reviews with purchase activity over time until their provenance is confirmed.</p></article>
+<article class="p1-card"><h3>Duplicate and relationship checks</h3><p>No exact duplicate rows were found in the six CSV files. The primary keys checked are unique, and the non-blank user, product, session, interaction and purchase foreign keys matched their related tables. There are 143 repeated product_name occurrences while product_id remains unique; visuals grouped by product_name can combine separate product IDs, so use product_id when SKU-level precision is required.</p></article>
+<article class="p1-card"><h3>Time and unit consistency</h3><p>dwell_time_ms is stored in milliseconds. Convert it to seconds for an understandable KPI. Purchase total_amount also reconciles to quantity × unit_price on every purchase row in the supplied file.</p></article>
+</div></div></section>
 
-<section class="case-section dark"><div class="case-wrap case-intro"><p class="case-label">DATA QUALITY REVIEW</p><h2>Issues identified and treatment considerations</h2><p>I checked missing values, key uniqueness and referential integrity across the supplied tables. Missing fields were assessed in context rather than automatically replaced with averages or arbitrary values.</p></div>
-<div class="case-wrap case-findings">
-<div class="case-card"><h3>Missing delivery timestamps</h3><p>The orders table has 1,783 missing carrier timestamps and 2,965 missing customer-delivery timestamps. These fields are not valid for every order status. Retain missing values and exclude undelivered orders from delivery-duration calculations instead of imputing dates.</p></div>
-<div class="case-card"><h3>Optional review text</h3><p>Review titles are blank in 87,656 rows and review messages in 58,247 rows. These are optional feedback fields; preserve blanks and use review_score for rating analysis rather than treating every blank comment as a missing rating.</p></div>
-<div class="case-card"><h3>Unclassified product attributes</h3><p>610 product rows have no category name and corresponding descriptive attributes are also blank. Two product rows have missing weight and dimension fields. Keep unknown categories identifiable as unclassified and avoid inventing product attributes.</p></div>
-<div class="case-card"><h3>Repeated review identifiers</h3><p>There are 814 review_id occurrences beyond the first occurrence. The repeated IDs are associated with different order records, not exact duplicate rows. Do not delete them blindly; validate the review table's grain and use order-level context when joining to orders.</p></div>
-<div class="case-card"><h3>Key and relationship checks</h3><p>Customer, order, product and seller identifiers are unique in their respective entity tables. All order-item, payment and review order IDs checked were present in the orders table; item product and seller IDs and order customer IDs also matched their parent tables.</p></div>
-<div class="case-card"><h3>Metric definition control</h3><p>Item price revenue and payment value are different business measures. Use item price for product sales revenue and payment_value for amounts recorded in payment transactions; do not combine or label them as the same KPI.</p></div>
-</div></section>
+<section class="p1-section"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">BUSINESS FINDINGS</p><h2>Patterns across engagement, sales and reviews</h2><p>The following values are recalculated from the uploaded CSVs. They are descriptive results and do not establish that one behaviour caused another.</p></div><div class="p1-grid">
+<article class="p1-card"><h3>Electronics leads category revenue</h3><div class="p1-value">40,316.42</div><p>Electronics generated the highest purchase value, about 31.1% of the total. Sports & Outdoors followed at 21,000.52 and Home & Kitchen at 17,712.88.</p></article>
+<article class="p1-card"><h3>Top product by purchase value</h3><div class="p1-value">8,459.40</div><p>Apple Accessorie Stand generated the highest product-level purchase value and sold 96 units when grouped by the product name used in the report.</p></article>
+<article class="p1-card"><h3>Top interacted product</h3><div class="p1-value">6,942</div><p>Apple Accessorie Stand also recorded the most interaction events, making it a useful product for comparing engagement with purchase outcomes.</p></article>
+<article class="p1-card"><h3>Mobile dominates interaction activity</h3><div class="p1-value">56.7%</div><p>56,717 interaction records were associated with mobile sessions, compared with 32,824 desktop and 10,459 tablet interactions.</p></article>
+<article class="p1-card"><h3>Average dwell time</h3><div class="p1-value">17.94 sec</div><p>Mean interaction dwell time is 17.94 seconds. Interactions in converted sessions averaged 17.49 seconds, compared with 18.00 seconds in non-converted sessions.</p><p class="p1-small">The difference is descriptive; longer dwell time should not be assumed to cause or prevent conversion.</p></article>
+<article class="p1-card"><h3>Session purchase rate</h3><div class="p1-value">7.46%</div><p>1,440 of 19,315 sessions were marked converted. All purchase sessions in the supplied purchase table map to sessions flagged as converted.</p></article>
+<article class="p1-card"><h3>Average order value</h3><div class="p1-value">89.94</div><p>Total purchase value of 129,510.85 divided by 1,440 distinct orders. This uses order_id as the order-level denominator, not the 1,737 purchase rows.</p></article>
+<article class="p1-card"><h3>Review experience</h3><div class="p1-value">4.07 / 5</div><p>The 1,253 review records average 4.07. Clothing & Accessories has the lowest category average at 3.96 across 210 reviews; Electronics is highest at 4.17 across 189 reviews.</p></article>
+<article class="p1-card"><h3>Product-level rating summary</h3><div class="p1-value">4.05 / 5</div><p>The mean of products[rating_avg] across 452 products with ratings is 4.05. This is a product-level average and differs from the review-record average of 4.07.</p></article>
+</div><p class="p1-note">Revenue and average order value are shown in the numeric units stored in the supplied data. No currency was specified in the source files. Product spelling is retained as stored in the source catalogue.</p></div></section>
 
-<section class="case-section"><div class="case-wrap case-intro"><p class="case-label">BUSINESS FINDINGS</p><h2>What the data reveals</h2><p>Findings are calculated from the supplied CSV files. Revenue is based on order-item price and review statistics are based on review records.</p></div>
-<div class="case-wrap case-findings">
-<div class="case-card"><h3>Revenue concentration by category</h3><div class="metric">R$1.26M</div><p>beleza_saude (Beauty and Health) generated the highest category item revenue, followed by relogios_presentes at R$1.21M and cama_mesa_banho at R$1.05M.</p></div>
-<div class="case-card"><h3>Category experience gap</h3><div class="metric">3.49 / 5</div><p>moveis_escritorio (Office Furniture) averaged 3.49 across 1,687 review records. Its combination of meaningful revenue (R$275K) and weaker ratings warrants investigation into product quality, listing accuracy and delivery experience.</p></div>
-<div class="case-card"><h3>Repeat purchasing</h3><div class="metric">3.12%</div><p>2,997 of 96,096 distinct customer identities placed more than one order in the available data. This is a customer-level repeat share, not a session conversion rate.</p></div>
-<div class="case-card"><h3>Overall review score</h3><div class="metric">4.09 / 5</div><p>The 99,224 review records average 4.09. 77.07% of records have a score of 4 or 5, while 14.69% have a score of 1 or 2.</p></div>
-<div class="case-card"><h3>Highest-revenue individual product</h3><div class="metric">R$63,885</div><p>Product ID bb50f2e2… generated the highest item-price revenue in the supplied order-item records, across 195 item lines and 187 distinct orders. Product names are not present in the supplied product table.</p></div>
-<div class="case-card"><h3>Revenue versus payment value</h3><div class="metric">R$16.01M</div><p>Total payment_value is R$16.01M, compared with R$13.59M in item price revenue. Payment value includes transaction amounts beyond item price, so the two totals answer different questions.</p></div>
-</div><p class="case-note case-wrap">Category names are shown as stored in the source data. Product IDs are shortened for readability. These are descriptive findings and do not establish that a category or product characteristic caused a rating or purchasing outcome.</p></section>
+<section class="p1-section dark"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">DAX MEASURE EXAMPLES</p><h2>Definitions behind the key metrics</h2><p>These examples use the fields present in the six-table model. They are clear, reproducible definitions for the portfolio and are not presented as a verbatim export of every saved measure in the PBIX.</p></div><div class="p1-grid two">
+<article class="p1-card"><h3>Total Revenue</h3><pre class="p1-code">Total Revenue =
+SUM ( purchases[total_amount] )</pre><p>Sum of purchase-line total_amount. The result is 129,510.85.</p></article>
+<article class="p1-card"><h3>Total Orders</h3><pre class="p1-code">Total Orders =
+DISTINCTCOUNT ( purchases[order_id] )</pre><p>Counts distinct orders, not purchase rows. The result is 1,440.</p></article>
+<article class="p1-card"><h3>Average Order Value</h3><pre class="p1-code">Average Order Value =
+DIVIDE ( [Total Revenue], [Total Orders] )</pre><p>Calculates average purchase value per distinct order: 89.94.</p></article>
+<article class="p1-card"><h3>Purchase Rate</h3><pre class="p1-code">Purchase Rate =
+DIVIDE (
+    CALCULATE (
+        DISTINCTCOUNT ( sessions[session_id] ),
+        sessions[is_converted] = TRUE ()
+    ),
+    DISTINCTCOUNT ( sessions[session_id] )
+)</pre><p>Measures the share of sessions marked converted: 7.46%.</p></article>
+<article class="p1-card"><h3>Average Dwell Time (Seconds)</h3><pre class="p1-code">Average Dwell Time (Seconds) =
+DIVIDE ( AVERAGE ( interactions[dwell_time_ms] ), 1000 )</pre><p>Converts the mean dwell_time_ms value into seconds: 17.94 seconds.</p></article>
+<article class="p1-card"><h3>Average Review Score</h3><pre class="p1-code">Average Review Score =
+AVERAGE ( reviews[rating] )</pre><p>Calculates the review-record average rating: 4.07 out of 5. The PBIX card based on products[rating_avg] is a separate product-level average of 4.05.</p></article>
+</div></div></section>
 
-<section class="case-section dark"><div class="case-wrap case-intro"><p class="case-label">DAX MEASURE EXAMPLES</p><h2>Measures used to define business performance</h2><p>These are transparent DAX examples aligned to the supplied Olist schema. They illustrate the definitions for the portfolio; they are not claimed to be a verbatim extraction of every measure saved in the PBIX.</p></div>
-<div class="case-wrap">
-<div class="case-card"><h3>Total Product Revenue</h3><pre class="case-code">Total Product Revenue =
-SUM ( 'olist_order_items_dataset'[price] )</pre><p>Measures product item revenue before freight. This is the basis for the R$13.59M figure.</p></div><br>
-<div class="case-card"><h3>Total Orders</h3><pre class="case-code">Total Orders =
-DISTINCTCOUNT ( 'olist_orders_dataset'[order_id] )</pre><p>Counts unique orders rather than order-item rows, preventing multi-item orders from being counted more than once.</p></div><br>
-<div class="case-card"><h3>Average Review Score</h3><pre class="case-code">Average Review Score =
-AVERAGE ( 'olist_order_reviews_dataset'[review_score] )</pre><p>Calculates the mean review score on the 1–5 scale in the current filter context.</p></div><br>
-<div class="case-card"><h3>Repeat Customer Rate</h3><pre class="case-code">Repeat Customer Rate =
-VAR CustomerOrderCounts =
-    ADDCOLUMNS (
-        VALUES ( 'olist_customers_dataset'[customer_unique_id] ),
-        "OrderCount",
-            CALCULATE (
-                DISTINCTCOUNT ( 'olist_orders_dataset'[order_id] )
-            )
-    )
-VAR RepeatCustomers =
-    COUNTROWS (
-        FILTER ( CustomerOrderCounts, [OrderCount] > 1 )
-    )
-RETURN
-    DIVIDE (
-        RepeatCustomers,
-        DISTINCTCOUNT ( 'olist_customers_dataset'[customer_unique_id] )
-    )</pre><p>Calculates the share of distinct customer identities with more than one order. This requires the customer-to-orders relationship through customer_id and should be formatted as a percentage.</p></div>
-</div></section>
+<section class="p1-section"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">DATA PREPARATION & MODEL</p><h2>From source tables to an interactive report</h2><p>The report uses the six business tables and a derived calendar table to support product, session and time-based analysis.</p></div><figure class="p1-image"><img src="image/project1-power-query.png" alt="Project 1 Power Query data preparation"><figcaption>Power Query preparation for the six source tables.</figcaption></figure><figure class="p1-image"><img src="image/project1-data-model.png" alt="Project 1 Power BI data model"><figcaption>Power BI data model for users, products, purchases, reviews, sessions and interactions.</figcaption></figure></div></section>
 
-<section class="case-section"><div class="case-wrap case-intro"><p class="case-label">BUSINESS RECOMMENDATIONS</p><h2>From findings to practical next steps</h2></div><div class="case-wrap case-grid">
-<div class="case-card"><h3>Protect leading categories</h3><p>Review stock availability, seller performance and margin in Beauty and Health and Watches and Gifts. High revenue alone does not confirm high profitability, so incorporate cost and margin data before changing investment.</p></div>
-<div class="case-card"><h3>Investigate weaker-rated categories</h3><p>Prioritize Office Furniture for a deeper review of product descriptions, quality complaints, seller performance and delivery outcomes. Compare themes in low-score feedback before selecting corrective actions.</p></div>
-<div class="case-card"><h3>Build repeat purchasing</h3><p>Investigate customer cohorts, time between orders and category-specific repurchase patterns. Test relevant post-purchase engagement and retention initiatives, then measure repeat order rate over a defined period.</p></div>
-</div></section>
+<section class="p1-section dark"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">POWER BI REPORT</p><h2>Three dashboard views</h2><p>The PBIX contains three report pages. The dashboard screenshots below retain the repository's existing image paths.</p></div><div class="p1-dashboard-grid">
+<figure class="p1-image"><img src="image/product-performance.png" alt="Project 1 Product Performance and Sales dashboard"><figcaption>01 · Product Performance & Sales — revenue, monthly trend, leading products and category performance.</figcaption></figure>
+<figure class="p1-image"><img src="image/customer-behavior.png" alt="Project 1 Customer Behaviour and Conversion dashboard"><figcaption>02 · Customer Behaviour & Conversion — interaction volume, session conversion, dwell time, device type and product engagement.</figcaption></figure>
+<figure class="p1-image"><img src="image/customer-reviews.png" alt="Project 1 Customer Reviews and Rating dashboard"><figcaption>03 · Customer Reviews & Rating — review volume, category ratings and most-reviewed products.</figcaption></figure>
+</div></div></section>
 
-<section class="case-section dark"><div class="case-wrap case-intro"><p class="case-label">POWER BI REPORT</p><h2>Interactive dashboard pages</h2><p>The report is organized around sales performance, product/category comparisons and customer reviews.</p></div><div class="case-wrap">
-<h3>Sales and Revenue Analysis</h3><div class="case-dashboard"><img src="image/product-performance.png" alt="Olist sales and revenue analysis dashboard"></div>
-<h3>Product and Category Performance</h3><div class="case-dashboard"><img src="image/customer-behavior.png" alt="Olist product and category performance dashboard"></div>
-<h3>Customer and Review Analysis</h3><div class="case-dashboard"><img src="image/customer-reviews.png" alt="Olist customer and review analysis dashboard"></div>
-</div></section>
+<section class="p1-section"><div class="p1-wrap"><div class="p1-heading"><p class="p1-label">BUSINESS IMPLICATIONS</p><h2>Where the analysis points next</h2></div><div class="p1-grid two">
+<article class="p1-card"><h3>Review the mobile journey</h3><p>Mobile accounts for 56.7% of interaction events. Compare mobile conversion and checkout steps with desktop to identify whether friction exists at a specific stage.</p></article>
+<article class="p1-card"><h3>Investigate engagement-to-purchase gaps</h3><p>Apple Accessorie Stand leads both interaction volume and purchase value. Compare its conversion path with highly viewed products that generate fewer purchases.</p></article>
+<article class="p1-card"><h3>Improve lower-rated categories</h3><p>Review feedback for Clothing & Accessories and Office Products, then group comments by themes such as fit, description accuracy, quality and fulfilment before proposing changes.</p></article>
+<article class="p1-card"><h3>Track conversion over consistent periods</h3><p>Monitor the share of converted sessions alongside distinct orders, average order value and device type. Keep the denominator consistent when comparing periods.</p></article>
+</div></div></section>
 
-<section class="case-cta"><p class="case-label">PROJECT SUMMARY</p><h2>Connecting commercial performance with customer experience</h2><p>This project demonstrates an end-to-end analytical workflow: profiling source tables, validating data quality, defining measures, modeling related datasets and using Power BI to investigate revenue, category performance, customer retention and review outcomes. The findings provide a starting point for more targeted commercial and customer-experience decisions.</p><div><span class="case-tag">SQL</span><span class="case-tag">Excel</span><span class="case-tag">Power Query</span><span class="case-tag">Power BI</span><span class="case-tag">DAX</span><span class="case-tag">Data Modeling</span></div></section>
+<section class="p1-cta"><div class="p1-wrap"><p class="p1-label">PROJECT SUMMARY</p><h2>Turning customer activity into measurable questions</h2><p>This project demonstrates data preparation, relationship checks, DAX metric definition and Power BI reporting across customer engagement, conversion, product sales and feedback. The analysis separates session conversion from order counts and distinguishes review-level averages from product-level rating summaries.</p><a class="p1-back" href="index.html#projects">← Back to Portfolio</a></div></section>
 </main>
-<section class="project-navigation"><a href="index.html" class="back-btn">← Back to Portfolio</a></section>
 </body>
 </html>
